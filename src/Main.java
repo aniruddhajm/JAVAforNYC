@@ -1,3 +1,4 @@
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
@@ -81,8 +82,60 @@ public class Main {
 
         // int String = 90;
 
-        int cha = 'B';
-        System.out.println(cha);
+//        int cha = 'B';
+//        System.out.println(cha);
 
+//        ----------------------------------------------------------------------------------
+
+//        Reading Input:
+
+//        Ex1:
+//        Scanner sc1 = new Scanner(System.in);
+//        System.out.println("Enter an integer value: ");
+//        int a = sc1.nextInt();
+//        System.out.println("Integer value = " + a + "\n");
+
+//        Ex2:
+//        Scanner sc2 = new Scanner(System.in);
+//        System.out.println("Enter an floating point number: ");
+//        float fl = sc2.nextFloat();
+//        System.out.println("Float point number = " + fl);
+
+//        Ex3:
+//          Scanner sc3 = new Scanner(System.in);
+//          System.out.println("Enter two integer values: ");
+//          int n = sc3.nextInt();
+//          int n1 = sc3.nextInt();
+//          System.out.println("Two integer values are: " + n + " and " + n1);/
+
+//        Ex4:
+//        Take two input numbers:
+//        Scanner sc4 = new Scanner(System.in);
+//        System.out.print("Enter first number: ");
+//        int num1 = sc4.nextInt();
+//        System.out.print("Enter second number: ");
+//        int num2 = sc4.nextInt();
+//        System.out.println("\n" + "Num1 = " + num1 + "\n" + "Num2 = " + num2);
+
+//        Ex5:
+//        Input as string:
+//        Scanner sc5 = new Scanner(System.in);
+//        System.out.println("Enter name: ");
+//        String name = sc5.nextLine();
+//        System.out.println("Name: " + name);
+
+//        Ex6:
+//        Scanner sc6 = new Scanner(System.in);
+//        System.out.println("Enter age: ");
+//        int age = sc6.nextInt();
+//        System.out.println("Age = " + age);
+
+//        sc6.nextLine();
+
+//        System.out.println("Enter name: ");
+//        String name = sc6.nextLine();
+//        System.out.println("Name = " + name);
+
+//        System.out.println("Hello " + name + " you are " + age + " year old");
     }
 }
