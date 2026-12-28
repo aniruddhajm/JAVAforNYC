@@ -137,5 +137,92 @@ public class Main {
 //        System.out.println("Name = " + name);
 
 //        System.out.println("Hello " + name + " you are " + age + " year old");
-    }
-}
+
+//        Ex7:
+//        We get a InputMismatchException" error when input is 128
+//        ie., out of range.
+
+//        Scanner sc7 = new Scanner(System.in);
+//        int a1 = sc7.nextByte();
+//        System.out.println(a1);
+
+//        Sum of two integers:
+//        int sum;
+//        Scanner s1 = new Scanner(System.in);
+//        int a = s1.nextInt();
+//        int b = s1.nextInt();
+//        sum = a + b;
+//        System.out.println(sum);
+
+//        Greet the user:
+//        Scanner s2 = new Scanner(System.in);
+//        String name = s2.next();
+//        int age = s2.nextInt();
+//        System.out.println("Hello " + name + " you are " + age + " years old.");
+
+//        Swap two numbers with temp variable:
+//        Scanner s = new Scanner(System.in);
+//        int a = s.nextInt();
+//        int b = s.nextInt();
+//        int temp = a;
+//        a = b;
+//        b = temp;
+//        System.out.println(a);
+//        System.out.println(b);
+
+//        Swap two numbers without third variable:
+//        Scanner s = new Scanner(System.in);
+//
+//                int a = s.nextInt();
+//                int b = s.nextInt();
+//
+//                a = a + b; // a = 30
+//                b = a - b;
+//                a = a - b;
+//
+//                System.out.println(a);
+//                System.out.println(b);
+
+//            Operators:
+
+//                int o = 100;
+//                int p = 20;
+
+//          Arithmetic Operators
+//            System.out.println(o + p); // 120
+//            System.out.println(o - p); // 80
+//            System.out.println(o * p); // 2000
+//            System.out.println(o / p);// 5
+//            System.out.println(o % p); // 0
+
+//        Post and pre Increment:
+//        int q = 1;
+//        int r = 2;
+
+//        System.out.println(r--);
+//        System.out.println(r);
+
+//        Ex1:well welll donee
+//        int x = 1, y = 2;
+//        int z = x++ + ++x + --y + y--;
+//        System.out.println(z);
+//        System.out.println(x);
+//        System.out.println(y);
+
+//        ex2:
+//        int ch1 = 'a';
+//        System.out.println(ch1--);
+
+//            **ex3**:
+//        int u = 1, v = 2;
+//        int w = u+++v;
+//        System.out.println(w); // 3
+
+//        MCQ:
+//        int x = 0;
+//        System.out.println(x += 1);
+
+
+
+            }
+        }
