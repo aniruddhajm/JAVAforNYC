@@ -222,8 +222,17 @@ public class Main {
 //        int x = 0;
 //        System.out.println(x += 1);
 
+//        MCQ:
+//        int a = 2;
+//        int b = 3;
+//        boolean result = (a++ < b) && (b++ > a);
+//        System.out.println(result);
+//        System.out.println(a);
+//        System.out.println(b);
 
 
 
-            }
+
+
+    }
         }
