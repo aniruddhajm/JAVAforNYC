@@ -230,5 +230,40 @@ public class Main {
 //        System.out.println(a);
 //        System.out.println(b);
 
+//        int in = 123;
+//        System.out.println(in / 10);
+//        System.out.println(in % 10);
+
+//        Relational Operators:
+//        System.out.println(10 == 10);
+
+//        Logical Operators:
+//        Bitwise Operators:
+//        System.out.println(5 & 3);
+//        System.out.println(4 | 5);
+//        System.out.println(4 ^ 5);
+
+//        Bitwise not (~):
+//        byte a = 5;
+//        System.out.println(~a);
+
+//        Left shift (<<):
+//        System.out.println(5 << 1); // 10
+
+//        Right shift (<<):
+//        System.out.println(5 >> 1);
+
+        // Short-hand Operator:
+
+//        Math API:
+//        System.out.println(Math.max(5,4));
+//        System.out.println(Math.min(5,4));
+//        System.out.println(Math.abs(5));
+//        System.out.println(Math.floor(5.7));
+//        System.out.println(Math.ceil(5.1));
+//        System.out.println(Math.round(5.49));
+//        System.out.println(Math.pow(2,3));
+//        System.out.println(Math.sqrt(27));
+//        System.out.println(Math.cbrt(27));
     }
-        }
+}
