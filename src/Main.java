@@ -265,5 +265,129 @@ public class Main {
 //        System.out.println(Math.pow(2,3));
 //        System.out.println(Math.sqrt(27));
 //        System.out.println(Math.cbrt(27));
+//____________________________________________________________
+//        Control Flow Statements:
+
+//        The following is my logic:
+//        String gender;
+//        System.out.println("Enter M/F");
+//        Scanner s1 = new Scanner(System.in);
+//        String gen = s1.next();
+//        gender = gen;
+//        if (gender.equals("M")) {
+//            System.out.println("Good morning Sir");
+//        }else if (gender.equals("F")){
+//            System.out.println("Good morning Ma'am");
+//        }else {
+//            System.out.println("Chakka h kya");
+//        }
+//        The .equals() method is not yet taught to me by any instructor but chatGPT or one can say I researched a bit.
+
+//        Let us now start following what our lecture says
+//        if (10>5)
+//            System.out.println("huihui - 1");
+//        if (20>10)
+//            System.out.println("huihui - 2");
+//        if (50>10)
+//            System.out.println("huihui - 3");
+//        else
+//            System.out.println("no one is true");
+
+
+//        Maximum of two:
+//        int a = 100, b = 90;
+//
+//        if(a > b) {
+//            System.out.println(a + " is max");
+//        }else {
+//            System.out.println(b + " is max");
+//        }
+
+//        Number is even or odd:
+//        System.out.println("Enter a number n: ");
+//        Scanner sc = new Scanner(System.in);
+//        int n = sc.nextInt();
+//        if (n % 2 == 0) {
+//            System.out.println(n + " is even");
+//        } else {
+//            System.out.println(n + " is odd");
+//        }
+
+//        Weekday by week number:
+//        for (int i = 1; i <= 8; i++) {
+//            System.out.println("Enter a weekday number: ");
+//            Scanner sc = new Scanner(System.in);
+//            int wNum = sc.nextInt();
+//
+//            if (wNum == 1)
+//                System.out.println("Sunday");
+//            else if (wNum == 2)
+//                System.out.println("Monday");
+//            else if (wNum == 3)
+//                System.out.println("Tuesday");
+//            else if (wNum == 4)
+//                System.out.println("Wednesday");
+//            else if (wNum == 5)
+//                System.out.println("Thursday");
+//            else if (wNum == 6)
+//                System.out.println("Friday");
+//            else if (wNum == 7)
+//                System.out.println("Saturday");
+//            else
+//                System.out.println("Invalid weekday");
+//            System.out.println("Out of for loop");
+//        }
+
+//        Year is a leap year or not:
+
+//        centuryYear
+
+//        Scanner y = new Scanner(System.in);
+//        System.out.println("Enter year: ");
+//        int year = y.nextInt();
+//        boolean centuryYear;
+
+//        % - last digit milto
+//        / - last digit delete hoto
+//        if (year % 100 == 0 ) {
+//            if (year % 400 == 0) {
+//                System.out.println("Leap year");
+//            }else {
+//                System.out.println("Not a leap year");
+//            }
+//        } else {
+//            if (year % 4 == 0) {
+//                System.out.println("Leap year");
+//            }else {
+//                System.out.println("Not a leap year");
+//            }
+//        }
+
+        // 1-1-2027 Friday wohuh!
+
+        // Shopping Discount:
+
+//        Scanner shopDis = new Scanner(System.in);
+//        System.out.println("Enter total bill: ");
+//        int amt = shopDis.nextInt();
+//        double dis = 0;
+//
+//        if (amt > 0 && amt <= 5000)
+//            dis = 0;
+//        else if (amt > 5000 && amt <= 7000)
+//            dis = 0.05;
+//        else if (amt > 7000 && amt <= 9000)
+//            dis = 0.1;
+//        else if (amt > 9000)
+//            dis = 0.2;
+//        else
+//            System.out.println("Discount can not be said.");
+//
+//        double discountedAmt = amt * dis;
+//        double bill = amt - discountedAmt;
+//
+//        if (!(amt < 0))
+//            System.out.println(bill);
+
     }
 }
