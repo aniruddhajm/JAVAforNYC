@@ -279,17 +279,17 @@ public class Main {
 //        }else if (gender.equals("F")){
 //            System.out.println("Good morning Ma'am");
 //        }else {
-//            System.out.println("Chakka h kya");
+//            System.out.println("Invalid Input");
 //        }
 //        The .equals() method is not yet taught to me by any instructor but chatGPT or one can say I researched a bit.
 
 //        Let us now start following what our lecture says
 //        if (10>5)
-//            System.out.println("huihui - 1");
+//            System.out.println("hello - 1");
 //        if (20>10)
-//            System.out.println("huihui - 2");
+//            System.out.println("hello - 2");
 //        if (50>10)
-//            System.out.println("huihui - 3");
+//            System.out.println("hello - 3");
 //        else
 //            System.out.println("no one is true");
 
