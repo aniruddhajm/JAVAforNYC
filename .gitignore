@@ -1,20 +1,19 @@
+
 ### IntelliJ IDEA ###
+.idea/
+*.iml
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
 .kotlin
 
 ### Eclipse ###
-.apt_generated
+.apt_generated/
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
-.sts4-cache
+.sts4-cache/
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
 ### NetBeans ###
 /nbproject/private/
@@ -23,12 +22,18 @@ bin/
 /nbdist/
 /.nb-gradle/
 
-# IntelliJ IDEA
-.idea/
-*.iml
-
 ### VS Code ###
 .vscode/
 
+### Node.js ###
+node_modules/
+
 ### Mac OS ###
 .DS_Store
+
+
+# Logs
+*.log
+
+# Operating System
+Thumbs.db
